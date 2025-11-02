@@ -1,0 +1,174 @@
+{
+  "cuit": "30715008633",
+  "pedido": "0001 00008810-",
+  "fecha": "30/10/25",
+  "fecha_entrega": "10/11/25",
+  "subtotal": null,
+  "total": 0.0,
+  "filas": 18,
+  "cantidad_total": 103.0,
+  "items": [
+    {
+      "codigo": "2675",
+      "pres": "12.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Alfajor relleno con mousse de frutos rojos y baño de chocolate x 50g",
+      "unit": 725.0,
+      "precio": 8.7,
+      "monto": 104.4
+    },
+    {
+      "codigo": "2677",
+      "pres": "12.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Alfajor relleno con mousse de frutos rojos x 40g",
+      "unit": 578.0,
+      "precio": 6.936,
+      "monto": 83.232
+    },
+    {
+      "codigo": "2678",
+      "pres": "12.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Alfajor relleno con mousse de limon x 40g",
+      "unit": 578.0,
+      "precio": 6.936,
+      "monto": 83.232
+    },
+    {
+      "codigo": "2679",
+      "pres": "12.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Alfajor de chocolate relleno de DDL con baño de chocolate x 55g",
+      "unit": 736.0,
+      "precio": 8.832,
+      "monto": 105.984
+    },
+    {
+      "codigo": "2680",
+      "pres": "12.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Alfajor relleno de dulce de leche x 45g",
+      "unit": 645.0,
+      "precio": 7.74,
+      "monto": 92.88
+    },
+    {
+      "codigo": "2681",
+      "pres": "3.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Budin de vainilla con frutas x 200g",
+      "unit": 2.048,
+      "precio": 24.576,
+      "monto": 73.728
+    },
+    {
+      "codigo": "2684",
+      "pres": "2.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas de naranja con baño de chocolate x 130g",
+      "unit": 2.083,
+      "precio": 24.996,
+      "monto": 49.992
+    },
+    {
+      "codigo": "2685",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas de limon con baño de chocolate x 130g",
+      "unit": 2.083,
+      "precio": 24.996,
+      "monto": 99.984
+    },
+    {
+      "codigo": "2686",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas crackers clasicas x 150g",
+      "unit": 1.374,
+      "precio": 16.488,
+      "monto": 65.952
+    },
+    {
+      "codigo": "2687",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas crackers sabor jamon x 150g",
+      "unit": 1.374,
+      "precio": 16.488,
+      "monto": 65.952
+    },
+    {
+      "codigo": "2896",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas crackers sabor queso x 150g",
+      "unit": 1.374,
+      "precio": 16.488,
+      "monto": 65.952
+    },
+    {
+      "codigo": "2897",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas crackers con 5 semillas x 150g",
+      "unit": 1.374,
+      "precio": 16.488,
+      "monto": 65.952
+    },
+    {
+      "codigo": "2710",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas de naranja SIN AZUCAR x 120g",
+      "unit": 1.393,
+      "precio": 16.716,
+      "monto": 66.864
+    },
+    {
+      "codigo": "2711",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas de chocolate SIN AZUCAR x 120g",
+      "unit": 1.393,
+      "precio": 16.716,
+      "monto": 66.864
+    },
+    {
+      "codigo": "2712",
+      "pres": "4.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas de limon SIN AZUCAR x 120g",
+      "unit": 1.393,
+      "precio": 16.716,
+      "monto": 66.864
+    },
+    {
+      "codigo": "2713",
+      "pres": "2.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Galletitas de vainilla SIN AZUCAR x 120g",
+      "unit": 1.393,
+      "precio": 16.716,
+      "monto": 33.432
+    },
+    {
+      "codigo": "2682",
+      "pres": "2.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Budin de vainilla con chips de chocolate x 200g",
+      "unit": 2.048,
+      "precio": 24.576,
+      "monto": 49.152
+    },
+    {
+      "codigo": "2683",
+      "pres": "2.00",
+      "cantidad": 12.0,
+      "descripcion": "ANGIOLA - Budin de vainilla x 200g",
+      "unit": 2.048,
+      "precio": 24.576,
+      "monto": 49.152
+    }
+  ]
+}
